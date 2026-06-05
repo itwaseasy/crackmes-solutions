@@ -47,6 +47,7 @@ Please note that the crackme level usually doesn't say anything, so I either use
 | "FFModule" by Hack The Box | [link](https://app.hackthebox.com/challenges/FFModule) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/ffmodule) |
 | "Coffee Invocation" by Hack The Box | [link](https://app.hackthebox.com/challenges/Coffee%2520Invocation) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/coffee_invocation) |
 | "ReRop" by Hack The Box | [link](https://app.hackthebox.com/challenges/ReRop) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/rerop) |
+| "Kernel Monarch" by Hack The Box | [link](https://app.hackthebox.com/challenges/Kernel%2520Monarch) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/kernel_monarch) |
 
 ## Level 4
 
