@@ -1,64 +1,54 @@
-# My solutions to various crackmes that I found interesting.
+# crackmes-solutions
 
-Please note that the crackme level usually doesn't say anything, so I either use what the author suggests or choose it myself.
+My solutions to crackmes and reversing challenges I found interesting. The writeups are on my blog, and the code (if there is any) is here.
 
-## Level 1
+C and C++ solutions build with CMake, Go ones with `make`, Java with Maven. The Python scripts need Python 3, plus angr, Unicorn or pwntools where they import them.
 
-|Name | Link | Solution|
-|--|--|--| 
-| "Keyg3n_M1#1" by Shad3 | [link](https://crackmes.one/crackme/5e66aea233c5d4439bb2dde8) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_Shad3_Keyg3n_M1_1) |
-| IOLI crackmes suite | [link](https://github.com/radareorg/radare2-book/raw/master/src/crackmes/ioli/IOLI-crackme.tar.gz) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/IOLI_crackmes_suite) |
-| "Guild hall adventure" by ker2x | [link](https://crackmes.one/user/ker2x) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_ker2x_guild_hall_adventure) |
-| "find_the_password" by oxygen240 | [link](https://crackmes.one/crackme/5ab77f5c33c5d40ad448c678) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_oxygen240_find_the_password) |
-| "Confusion" by bl4ack | [link](https://crackmes.one/crackme/61bbee6833c5d413767c9f20) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_bl4ack_Confusion) |
-| "x64_crackme_keygen" by dev0 | [link](https://crackmes.one/crackme/61c8b23a33c5d413767ca0de) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_dev0_x64_crackme_keygen) |
-| "Cookie's Byte Playground" by Blepperton | [link](https://crackmes.one/crackme/61d6402033c5d413767ca325) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/crackmes.one/level1_Blepperton_byte_playground) |
-| "Shop" by picoCTF | [link](https://mercury.picoctf.net/static/db20ea321ce780e69e29fd4b60e60fe0/source) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/shop) |
-| "Hurry up! Wait!" by picoCTF | [link](https://mercury.picoctf.net/static/7163c5d64bc60b4d079422da5c5e5053/svchost.exe) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/hurryUpWait) |
-| "Easy as GDB" by picoCTF | [link](https://mercury.picoctf.net/static/02142a2292c67ace2fe4ef82280ac907/brute) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/easyAsGDB) |
-| "OTP Implementation" by picoCTF | [binary](https://jupiter.challenges.picoctf.org/static/3cf0f72bb12b1fc6e96af00824beea49/otp) and [flag](https://jupiter.challenges.picoctf.org/static/3cf0f72bb12b1fc6e96af00824beea49/flag.txt) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/otpImplementation) |
-| "Wizardlike" by picoCTF | [binary](https://artifacts.picoctf.net/c/207/game) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/wizardlike) |
-| "Spooky License" by Hack The Box | [link](https://app.hackthebox.com/challenges/spooky-license) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/spooky_license) |
-| "ARMs Race" by Hack The Box | [link](https://app.hackthebox.com/challenges/ARMs%2520Race) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/arms_race) |
-| "BinCrypt Breaker" by Hack The Box | [link](https://app.hackthebox.com/challenges/BinCrypt%20Breaker) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/bincrypt_breaker) |
-| "Wayback" by Hack The Box | [link](https://app.hackthebox.com/challenges/Wayback) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/wayback) |
+## crackmes.one
 
+- [Cookie's Byte Playground by Blepperton](crackmes.one/level1_Blepperton_byte_playground), [writeup](https://pugachev.io/2023/12/16/cookies-byte-playground-by-blepperton/)
+- [Keyg3n_M1#1 by Shad3](crackmes.one/level1_Shad3_Keyg3n_M1_1), [writeup](https://pugachev.io/2023/12/16/keyg3n_m11-by-shad3/)
+- [Confusion by bl4ack](crackmes.one/level1_bl4ack_Confusion), [writeup](https://pugachev.io/2023/12/16/confusion-by-bl4ack/)
+- [x64_crackme_keygen by dev0](crackmes.one/level1_dev0_x64_crackme_keygen), [writeup](https://pugachev.io/2023/12/16/x64_crackme_keygen-by-dev0/)
+- [Guild Hall Adventure by ker2x](crackmes.one/level1_ker2x_guild_hall_adventure), [writeup](https://pugachev.io/2023/12/16/guild-hall-adventure-by-ker2x/)
+- [find_the_password by oxygen240](crackmes.one/level1_oxygen240_find_the_password), [writeup](https://pugachev.io/2023/12/16/find_the_password-by-oxygen240/)
 
-## Level 2
+## Hack The Box
 
-|Name | Link | Solution|
-|--|--|--| 
-| "Binary Bomb Lab" by OpenSecurityTraining2 | [course](https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/about) and [binaries](https://gitlab.com/opensecuritytraining/arch1001_x86-64_asm_code_for_class/-/tree/master/binary_bomb_lab) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/ost2/arch1001_bomb_lab) |
-| "Rolling My Own" by picoCTF | [link](https://mercury.picoctf.net/static/c4951a16150471875346d4a3cfddc703/remote) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/rollingMyOwn) |
-| "Powershelly" by picoCTF | [script](https://mercury.picoctf.net/static/64180dd699923792daa2806cf90b1bcf/rev_PS.ps1) and [output](https://mercury.picoctf.net/static/64180dd699923792daa2806cf90b1bcf/output.txt) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/powershelly) |
-| "Partial Encryption" by Hack The Box | [link](https://app.hackthebox.com/challenges/partial-encryption) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/partial_encryption) |
-| "Bombs Landed" by Hack The Box | [link](https://app.hackthebox.com/challenges/bombs-landed) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/bombs_landed) |
-| "Maze" by Hack The Box | [link](https://app.hackthebox.com/challenges/Maze) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/maze) |
-| "Virtually Mad" by Hack The Box | [link](https://app.hackthebox.com/challenges/Virtually%2520Mad) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/virtually_mad) |
-| "Rega's Town" by Hack The Box | [link](https://app.hackthebox.com/challenges/Rega's%2520Town) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/regas_town) |
-| "Hexecution" by Hack The Box | [link](https://app.hackthebox.com/challenges/Hexecution) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/hexecution) |
+- [Partial Encryption](hackTheBox/partial_encryption), [writeup](https://pugachev.io/2024/01/04/partial-encryption-by-hack-the-box/)
+- [Spooky License](hackTheBox/spooky_license), [writeup](https://pugachev.io/2024/01/08/spooky-license-by-hack-the-box/)
+- [Bombs Landed](hackTheBox/bombs_landed), [writeup](https://pugachev.io/2024/01/16/bombs-landed-by-hack-the-box/)
+- [Maze](hackTheBox/maze), [writeup](https://pugachev.io/2024/03/22/maze-by-hack-the-box/)
+- [FFModule](hackTheBox/ffmodule), [writeup](https://pugachev.io/2024/03/25/ffmodule-by-hack-the-box/)
+- [Virtually Mad](hackTheBox/virtually_mad), [writeup](https://pugachev.io/2024/03/26/virtually-mad-by-hack-the-box/)
+- [Coffee Invocation](hackTheBox/coffee_invocation), [writeup](https://pugachev.io/2024/04/02/coffee-invocation-by-hack-the-box/)
+- [PTRACE_NOPEEKING](hackTheBox/ptrace_nopeeking), [writeup](https://pugachev.io/2024/04/02/ptrace_nopeeking-by-hack-the-box/)
+- [Iterative Virus](hackTheBox/iterative_virus), [writeup](https://pugachev.io/2024/04/07/iterative-virus-by-hack-the-box/)
+- [ReRop](hackTheBox/rerop), [writeup](https://pugachev.io/2024/04/07/rerop-by-hack-the-box/)
+- [vmcrack](hackTheBox/vmcrack), [writeup](https://pugachev.io/2024/04/14/vmcrack-by-hack-the-box/)
+- [ARMs Race](hackTheBox/arms_race), [writeup](https://pugachev.io/2024/04/16/arms-race-by-hack-the-box/)
+- [BinCrypt Breaker](hackTheBox/bincrypt_breaker), [writeup](https://pugachev.io/2025/04/03/bincrypt-breaker-by-hack-the-box/)
+- [Wayback](hackTheBox/wayback), [writeup](https://pugachev.io/2025/04/06/wayback-by-hack-the-box/)
+- [vvm](hackTheBox/vvm), [writeup](https://pugachev.io/2025/04/11/vvm-by-hack-the-box/)
+- [Rega's Town](hackTheBox/regas_town), [writeup](https://pugachev.io/2025/07/06/regas-town-by-hack-the-box/)
+- [Hexecution](hackTheBox/hexecution), [writeup](https://pugachev.io/2025/11/03/hexecution-by-hack-the-box/)
+- [Kernel Monarch](hackTheBox/kernel_monarch), [writeup](https://pugachev.io/2026/06/05/kernel-monarch-by-hack-the-box/)
 
+## picoCTF
 
-## Level 3
+- [Rolling My Own](picoCTF/rollingMyOwn), [writeup](https://pugachev.io/2023/12/16/rolling-my-own-by-picoctf/)
+- [Shop](picoCTF/shop), [writeup](https://pugachev.io/2023/12/19/shop-by-picoctf/)
+- [Hurry up! Wait!](picoCTF/hurryUpWait), [writeup](https://pugachev.io/2023/12/20/hurry-up-wait-by-picoctf/)
+- [Easy as GDB](picoCTF/easyAsGDB), [writeup](https://pugachev.io/2023/12/22/easy-as-gdb-by-picoctf/)
+- [Powershelly](picoCTF/powershelly), [writeup](https://pugachev.io/2023/12/23/powershelly-by-picoctf/)
+- [OTP Implementation](picoCTF/otpImplementation), [writeup](https://pugachev.io/2023/12/26/otp-implementation-by-picoctf/)
+- [Wizardlike](picoCTF/wizardlike), [writeup](https://pugachev.io/2024/01/02/wizardlike-by-picoctf/)
+- [MATRIX](picoCTF/matrix), [writeup](https://pugachev.io/2024/01/11/matrix-by-picoctf/)
 
-|Name | Link | Solution|
-|--|--|--| 
-| "MATRIX" by picoCTF | [link](https://artifacts.picoctf.net/picoMini+by+redpwn/Reverse+Engineering/matrix/matrix) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/picoCTF/matrix) |
-| "FFModule" by Hack The Box | [link](https://app.hackthebox.com/challenges/FFModule) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/ffmodule) |
-| "Coffee Invocation" by Hack The Box | [link](https://app.hackthebox.com/challenges/Coffee%2520Invocation) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/coffee_invocation) |
-| "ReRop" by Hack The Box | [link](https://app.hackthebox.com/challenges/ReRop) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/rerop) |
-| "Kernel Monarch" by Hack The Box | [link](https://app.hackthebox.com/challenges/Kernel%2520Monarch) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/kernel_monarch) |
+## IOLI crackmes
 
-## Level 4
+- [IOLI crackmes 0x00 to 0x09](IOLI_crackmes_suite), [writeup](https://pugachev.io/2023/12/16/solutions-for-ioli-crackmes/)
 
-|Name | Link | Solution|
-|--|--|--| 
-| "PTRACE_NOPEEKING" by Hack The Box | [link](https://app.hackthebox.com/challenges/PTRACE_NOPEEKING) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/ptrace_nopeeking) |
-| "Iterative Virus" by Hack The Box | [link](https://app.hackthebox.com/challenges/Iterative%2520Virus) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/iterative_virus) |
-| "vvm" by Hack The Box | [link](https://app.hackthebox.com/challenges/vvm) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/vvm) |
+## OpenSecurityTraining2
 
-## Level 5
-
-|Name | Link | Solution|
-|--|--|--| 
-| "vmcrack" by Hack The Box | [link](https://app.hackthebox.com/challenges/vmcrack) | [solution](https://github.com/itwaseasy/crackmes-solutions/tree/master/hackTheBox/vmcrack) |
+- [Binary Bomb Lab, course Arch1001](ost2/arch1001_bomb_lab), [writeup](https://pugachev.io/2023/12/16/binary-bomb-lab-by-opensecuritytraining2-course-arch1001/)
