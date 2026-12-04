@@ -85,7 +85,8 @@ func generateRandoms() []int64 {
 }
 
 func unscramble(number int64, seed int64) string {
-	bits := strconv.FormatInt(number, 2)
+	// A block is 5 x 6 characters, each one becomes 2 bits. Keep the leading "00" markers.
+	bits := fmt.Sprintf("%060b", number)
 	markers := make([]byte, len(bits)/2)
 	result := make([]byte, len(bits)/2)
 
