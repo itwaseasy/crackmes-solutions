@@ -35,7 +35,7 @@ void bruteforce() {
   for (int key_length = 1; key_length <= maximum_key_size; ++key_length) {
     char *buffer = malloc(key_length + 1);
     memset(buffer, alphabet[0], key_length);
-    buffer[key_length+1] = 0;
+    buffer[key_length] = 0;
 
     printf("Checking options for key length = %d\n", key_length);
 
