@@ -9,19 +9,21 @@ constexpr int jumble(const int c) noexcept {
   return result > 15 ? result + 1 : result;
 }
 
-std::string get_flag(const auto &result) {
+std::string get_flag(const std::string &result) {
   mpz_t a, b, xored;
 
   mpz_init(xored);
-  mpz_init_set_str(a, static_cast<const char *>(result.data()), 16);
+  mpz_init_set_str(a, result.c_str(), 16);
   mpz_init_set_str(b,
                    "b4cbb83d4a7f83550fd73ec65ff938a736bda45a4a5fb08311afbef1fc42d48945062661b3d76dd4358ef91c5d16cc0104b3",
                    16);
 
   mpz_xor(xored, a, b);
-  void *exported{mpz_export(nullptr, nullptr, 1, sizeof(char), 0, 0, xored)};
+  size_t count{};
+  void *exported{mpz_export(nullptr, &count, 1, sizeof(char), 0, 0, xored)};
 
-  std::string flag{static_cast<const char *>(exported)};
+  // mpz_export's buffer has no terminating zero.
+  std::string flag{static_cast<const char *>(exported), count};
 
   mpz_clears(a, b, xored, nullptr);
   free(exported);
@@ -36,7 +38,7 @@ int main() {
 
   std::unordered_map<int, char> jumbled_chars;
   std::vector<int> decrypted(encrypted.length());
-  std::vector<char> result(encrypted.length());
+  std::string result(encrypted.length(), '0');
 
   for (const auto c: alphabet) {
     jumbled_chars.emplace(jumble(c) % 16, c);
