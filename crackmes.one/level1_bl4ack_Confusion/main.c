@@ -22,9 +22,13 @@ int main() {
   char *buffer = NULL;
   size_t linecap = 0;
 
-  size_t nameLength = getline(&buffer, &linecap, stdin);
+  ssize_t nameLength = getline(&buffer, &linecap, stdin);
   if (nameLength == -1) {
-    printf("Can't read the name: %s\n", strerror(errno));
+    if (feof(stdin)) {
+      printf("Name can't be empty\n");
+    } else {
+      printf("Can't read the name: %s\n", strerror(errno));
+    }
     goto exit;
   } else if (nameLength < 2) {
     printf("Name can't be empty\n");

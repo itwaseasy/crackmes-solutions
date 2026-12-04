@@ -17,9 +17,13 @@ int main(int argc, char *argv[]) {
   char *buffer = NULL;
   size_t linecap = 0;
 
-  size_t name_length = getline(&buffer, &linecap, stdin);
+  ssize_t name_length = getline(&buffer, &linecap, stdin);
   if (name_length == -1) {
-    printf("Can't read the name: %s\n", strerror(errno));
+    if (feof(stdin)) {
+      printf("Name can't be empty\n");
+    } else {
+      printf("Can't read the name: %s\n", strerror(errno));
+    }
     goto exit;
   } else if (name_length < 2) {
     printf("Name can't be empty\n");
